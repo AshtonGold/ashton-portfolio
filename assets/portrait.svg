@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Cartoon black cat</title>
+  <desc id="desc">A cartoon black cat head with pointed ears, white whiskers, and bright yellow eyes on a transparent background.</desc>
+  <path d="M211 197 193 91l111 62q96-41 192 0l111-62-18 106q45 58 45 126 0 154-143 181-91 18-182 0-143-27-143-181 0-68 45-126Z" fill="#090909" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+  <path d="m220 132 13 75 44-37m303-38-13 75-44-37" fill="#fff"/>
+  <path d="M269 267q48-49 104 0-54 55-104 0Zm158 0q56-49 104 0-56 55-104 0Z" fill="#ffd84d"/>
+  <ellipse cx="321" cy="268" rx="12" ry="29" fill="#090909"/>
+  <ellipse cx="479" cy="268" rx="12" ry="29" fill="#090909"/>
+  <circle cx="325" cy="256" r="5" fill="#fff"/>
+  <circle cx="483" cy="256" r="5" fill="#fff"/>
+  <path d="M379 329q21-20 42 0l-21 18z" fill="#fff"/>
+  <path d="M400 347q-26 36-59 5m59-5q26 36 59 5" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M338 340 226 319m112 45-122 2m246-26 112-21m-112 45 122 2" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <path d="M273 401q127 43 254 0" fill="none" stroke="#333" stroke-width="5" opacity=".55"/>
+</svg>

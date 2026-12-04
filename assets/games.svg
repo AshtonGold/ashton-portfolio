@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title">
+  <title id="title">
+    Game controller illustration
+  </title>
+  <rect width="800" height="480" fill="#081725"/>
+  <circle cx="400" cy="240" r="178" fill="#0d2940"/>
+  <path d="M225 187c9-37 41-63 80-63h190c39 0 71 26 80 63l43 165c10 39-31 69-63 46l-93-66H338l-93 66c-32 23-73-7-63-46z" fill="#101f30" stroke="#00d9ff" stroke-width="10"/>
+  <path d="M302 215v82m-41-41h82" stroke="#00d9ff" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="511" cy="219" r="14" fill="#3478ff"/>
+  <circle cx="552" cy="257" r="14" fill="#00d9ff"/>
+  <circle cx="470" cy="257" r="14" fill="#ffffff"/>
+  <circle cx="511" cy="297" r="14" fill="#3478ff"/>
+  <path d="M365 174h70m-35-35v70" stroke="#3478ff" stroke-width="5" opacity=".75"/>
+  <text x="400" y="424" text-anchor="middle" fill="#d8f4ff" font-family="Arial,sans-serif" font-size="24" letter-spacing="6">GAMES</text>
+</svg>
