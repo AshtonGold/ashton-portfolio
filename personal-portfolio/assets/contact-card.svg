@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" role="img" aria-labelledby="title">
+  <title id="title">
+    A simple message card
+  </title>
+  <rect x="42" y="50" width="436" height="230" rx="10" fill="#d9f8ff"/>
+  <path d="M87 104h346v148H87z" fill="#ffffff"/>
+  <path d="M87 108l173 119 173-119" fill="none" stroke="#168fc2" stroke-width="11" stroke-linejoin="round"/>
+  <path d="M88 250l121-95m223 95-121-95" stroke="#168fc2" stroke-width="11" stroke-linecap="round"/>
+  <path d="M260 170c-27-34-73 4 0 55 73-51 27-89 0-55z" fill="#00d9ff"/>
+  <circle cx="108" cy="62" r="9" fill="#00d9ff"/>
+  <path d="M407 55l8 17 19 2-14 12 4 18-17-9-17 10 4-19-14-12 19-3z" fill="#1e70c8"/>
+</svg>
